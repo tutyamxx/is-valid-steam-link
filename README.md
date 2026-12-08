@@ -17,6 +17,9 @@
 
 - Returns a `Boolean` indicating whether the string is a valid λ Steam url/link
 - It will return `false` if the parameter is empty or not a string.
+- Accepts HTTP(S), protocol-relative and bare links to `steamcommunity.com`, `steampowered.com`, `steamgames.com`, `steamusercontent.com`, `steamcontent.com`, `steamstatic.com`, `steamchina.com`, `steamdeck.com`, `steam.tv`, `s.team` and their subdomains.
+- Also accepts the Steam CDN hosts `steamcdn-a.akamaihd.net`, `steamcommunity-a.akamaihd.net` and `steamuserimages-a.akamaihd.net`.
+- Accepts Steam client links such as `steam://run/480`. A match checks syntax only. It does not verify that a command exists, a page is safe, or a redirect stays on Steam.
 
 ## CommonJS
 ```javascript
